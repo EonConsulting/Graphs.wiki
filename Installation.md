@@ -43,7 +43,7 @@ Inside of the `psr-4` tag, load the following:
 
 ````
 
-"EONConsulting\\PHPStencil\\": "Packages/InteractiveGraphs/src"
+"EONConsulting\\Graphs\\": "Packages/Graphs/src"
 
 ````
 
@@ -64,7 +64,7 @@ And enter into it:
 
 ````
 
-"Packages/InteractiveGraphs/src/Http/helpers.php"
+"Packages/Graphs/src/Http/helpers.php"
 
 ````
 
@@ -76,7 +76,7 @@ Open up `config/app.php`. In the `providers` array, enter the following:
 
 ````
 
-EONConsulting\PHPStencil\PHPStencilServiceProvider::class,
+EONConsulting\Graphs\GraphsServiceProvider::class,
 
 ````
 
@@ -86,7 +86,7 @@ In the same file, in the `aliases` array, enter:
 
 ````
 
-'InteractiveGraphs' => \EONConsulting\PHPStencil\src\Facades\PHPStencil::class,
+'Graphs' => \EONConsulting\Graphs\src\Facades\Graphs::class,
 
 ````
 
