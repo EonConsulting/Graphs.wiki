@@ -1,7 +1,7 @@
 # Welcome to the InteractiveGraphs wiki!
 
 
-To view the graph which is interactive you can access it via yourdomain/ e.g http://localhost:8000/ and for the fixed graph its http://localhost:8000/fixed
+To view the graph which is interactive you can access it via yourdomain/ e.g http://localhost:8000/igraph and for the fixed graph its http://localhost:8000/fixed
 
 
 
