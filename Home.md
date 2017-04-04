@@ -3,6 +3,8 @@
 
 To view the graph which is interactive you can access it via yourdomain/ e.g http://localhost:8000/igraph and for the fixed graph its http://localhost:8000/fixed
 
+To plot Math.sin graphs you can also can also achieve this via yourdomain/plotgraph e.g http://localhost:8000/plotgraph
+
 
 
 # How to draw the graph 
