@@ -13,28 +13,21 @@ Go to http://localhost:8000/lecturer
 
 In the text area write the code to draw a graph. the code should be in the following format.
 
-     <script type="text/javascript">
-
-           (function () {
-                      var b1 = JXG.JSXGraph.initBoard('box2', {boundingbox: [-4, 2, 6, -4]});
+    
+                      var b1 = JXG.JSXGraph.initBoard('jxgbox', {boundingbox: [-4, 2, 6, -4]});
 
                       // inside here write the implemantation of the function which will draw the graph.
 
-                       })();
-
-
-     </script>
+                      
      
 
 If you dont follow the fomart the graph will not be previewed. Below is how you can draw a polygon using the text area.
 
 
-      <script type="text/javascript">
-
-             (function () {
+     
              
                    // you can play arround with the bounding box coordinates which are in the format [x1,y1,x2,y2]
-                   var b1 = JXG.JSXGraph.initBoard('box2', {boundingbox: [-4, 2, 6, -4]});
+                   var b1 = JXG.JSXGraph.initBoard('jxgbox', {boundingbox: [-4, 2, 6, -4]});
                    var p1 = b1.create('point',[0,0], {name:'X',size:4});
                    var p2 = b1.create('point',[2,-1], {name:'B',size:4});
                    var p3 = b1.create('point',[-2,-3], {name:'C',size:4});
@@ -51,10 +44,7 @@ If you dont follow the fomart the graph will not be previewed. Below is how you 
                    
                    b1.update();
                     
-                          })();
-
-
-        </script>
+                        
         
         
         
